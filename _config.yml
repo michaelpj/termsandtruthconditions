@@ -26,7 +26,7 @@ redcarpet:
   extensions: [ "footnotes", "tables" ]
 more: "More"
 excerpt_separator: "<!-- more -->"
-comments: true
+comments: false
 
 theme: jekyll-whiteglass
 plugins:
@@ -53,6 +53,4 @@ jekyll-archives:
 
 twitter_username: mpeytonjones
 github_username:  michaelpj
-disqus:
-  shortname: termsandtruthconditions
 google_analytics: UA-111869417-1
