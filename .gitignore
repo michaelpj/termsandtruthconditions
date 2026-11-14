@@ -5,3 +5,4 @@ result
 .jekyll-metadata
 .jekyll-cache
 dist-newstyle
+.direnv
