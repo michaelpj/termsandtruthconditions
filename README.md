@@ -1,3 +1,3 @@
 ```
-nix-shell build/shell.nix
+nix-shell
 ```
