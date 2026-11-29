@@ -1,6 +1,7 @@
 ---
 title: Linear preferences and Pascal's Wager
 layout: post
+math: true
 date: 2015-04-08 23:49
 tags: [philosophy, maths]
 ---

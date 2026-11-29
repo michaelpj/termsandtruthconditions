@@ -1,5 +1,6 @@
 ---
 layout: post
+math: true
 title: "Covariance and contravariance in Scala"
 date: 2012-12-29 15:54
 comments: true

@@ -1,5 +1,6 @@
 ---
 layout: post
+math: true
 title: "Estimating the effectiveness of DCP - Part 2"
 date: 2012-11-04 14:00
 comments: true

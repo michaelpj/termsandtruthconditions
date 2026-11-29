@@ -1,5 +1,6 @@
 ---
 layout: post
+math: true
 title: "Using the free monad to avoid stack overflows in Scala"
 date: 2013-03-16 13:10
 comments: true
