@@ -21,6 +21,11 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - blog.nix
+  - haskell.nix
+  - blog.cabal
+  - cabal.project
+  - src
 strict_front_matter: true
 redcarpet:
   extensions: [ "footnotes", "tables" ]
